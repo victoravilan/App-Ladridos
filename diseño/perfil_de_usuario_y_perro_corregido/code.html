@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ladridos - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#fb9523",
+              "tertiary-container": "#fdc003",
+              "on-primary-fixed": "#230f00",
+              "error-container": "#f95630",
+              "on-error": "#ffefec",
+              "tertiary": "#755700",
+              "tertiary-dim": "#664b00",
+              "on-primary": "#fff0e6",
+              "primary": "#894c00",
+              "inverse-on-surface": "#9d9d9d",
+              "secondary-fixed": "#fed3c7",
+              "on-background": "#2e2f2f",
+              "surface-variant": "#dddddc",
+              "tertiary-fixed": "#fdc003",
+              "outline-variant": "#aeadad",
+              "on-tertiary-fixed-variant": "#604700",
+              "primary-fixed": "#fb9523",
+              "background": "#f8f6f6",
+              "on-secondary-fixed": "#51352c",
+              "on-tertiary": "#fff1db",
+              "on-tertiary-fixed": "#3d2b00",
+              "secondary-container": "#fed3c7",
+              "on-primary-container": "#482600",
+              "surface-bright": "#f8f6f6",
+              "error-dim": "#b92902",
+              "primary-fixed-dim": "#ea8811",
+              "surface-dim": "#d4d4d4",
+              "primary-dim": "#784200",
+              "on-surface-variant": "#5b5b5b",
+              "secondary-dim": "#67483f",
+              "on-tertiary-container": "#553e00",
+              "on-surface": "#2e2f2f",
+              "on-secondary-fixed-variant": "#705147",
+              "surface-container": "#e9e8e8",
+              "error": "#b02500",
+              "surface-tint": "#894c00",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#0d0e0f",
+              "outline": "#777777",
+              "surface-container-highest": "#dddddc",
+              "on-secondary-container": "#65473e",
+              "secondary": "#74544a",
+              "tertiary-fixed-dim": "#ecb200",
+              "surface": "#f8f6f6",
+              "surface-container-low": "#f2f0f0",
+              "on-error-container": "#520c00",
+              "secondary-fixed-dim": "#efc6b9",
+              "on-primary-fixed-variant": "#552d00",
+              "surface-container-high": "#e3e2e2",
+              "primary-container": "#fb9523",
+              "on-secondary": "#ffefeb"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Be Vietnam Pro', sans-serif;
+        background-color: #f8f6f6;
+        color: #2e2f2f;
+      }
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-[#f8f6f6] dark:bg-stone-900 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-2"><img alt="Ladridos Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui-nlbX23ffDIu5bZTaNxFX2xHQZKwouk3ZU_VPQzMjPp8bAlit1dP8Tcm6_TAPQwKitxW3caAMqW7coUvhZtXVjMk9ITkMmGU65K5o-TdnGhBBEB_zPebJXVqdEGrKyeb5yok01tZ6gA5l3ogNzZvswC0-DZvH1uWuil86OWTPxUwQaRCf7NgF_qbFDZgc2PZpiAkr0gJOEFgO66Eh19ZBImkoaypAOciPhH8r2_NaJHvq9pbnIpg8V3QiXkD9YPf_J8ETdO-O-Q"/></div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#e9e8e8] dark:hover:bg-stone-700 transition-colors duration-300">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-4 pt-4 pb-32">
+<!-- User Profile Section -->
+<section class="mb-8">
+<div class="flex flex-col md:flex-row items-center gap-6 md:gap-10">
+<div class="relative">
+<div class="w-32 h-32 rounded-xl overflow-hidden ring-4 ring-primary-container ring-offset-4 ring-offset-background">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Young woman smiling in outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFzjmti9Ye6aLZI0d5oP9cps0wcUEDinwYl2PyANXsklYT72pH0q3U6zhhSy2tCueQfN0LV_trP0pNqKKL4ekAer3e18vjAHGEtdvKxeemxs72aURQQvdtTMyoTu5RGYvovcUigPhQ5zJcbx3GsyJvX3BulgNJ9N7hXEKh696q6TktwSwOIAiMCsHHQZuwnNknaGCRd5tWbAKsRzKQF2HN0TJ4znQ0DjNxWezUw0r2IHqMGOGRV1XQmW0wAJvGmjey_K_2BwDhwmg"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary text-white p-1.5 rounded-full border-4 border-background">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-1 text-center md:text-left">
+<h1 class="text-4xl font-extrabold tracking-tight mb-2">Elena Rossi</h1>
+<p class="text-on-surface-variant font-medium mb-4">Dog lover &amp; weekend hiker from Seattle 🌲</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-8 mb-6">
+<div class="text-center">
+<span class="block text-xl font-bold">12.4k</span>
+<span class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Followers</span>
+</div>
+<div class="text-center">
+<span class="block text-xl font-bold">842</span>
+<span class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Following</span>
+</div>
+<div class="text-center">
+<span class="block text-xl font-bold text-primary">2.1k</span>
+<span class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Barks</span>
+</div>
+</div>
+<button class="px-8 py-3 bg-primary-container text-on-primary-container font-bold rounded-full hover:bg-primary-fixed-dim transition-all duration-300 active:scale-95 shadow-lg shadow-primary-container/20">
+                        Edit Profile
+                    </button>
+</div>
+</div>
+</section>
+<!-- Pet Profile Section - Organic Asymmetry -->
+<section class="mb-10 relative">
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col md:flex-row items-center gap-8 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary-container/10 rounded-full -mr-16 -mt-16"></div>
+<div class="relative z-10 w-full md:w-48 aspect-square rounded-xl overflow-hidden shadow-xl transform -rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Pet Profile" class="w-full h-full object-cover" data-alt="Happy Golden Retriever dog looking at the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLlggiIHFW_pKuTibdByywFoOCBk85YAu8pdwniOdaB-4WU-hu1LqigwG446MdF_vpxtJQrWbqWZMM_TGpvVbJDY9_Isi3bJUDSDGp-HMgOm8nszbCi-yohXdGNfBE3gvduMOGVpK3oufT_8s69rxwfExiUZBvT7E1ocyeoF1Dtf3HK1vO8o5FZ7-ZnLLZzABs2lC7edGOpwiQxWpqRKpmII76vSd7cdPRbivlKxmBaswuK3PqumwzFNm5zGZ9IQYnUNqV-54MM14"/>
+</div>
+<div class="relative z-10 flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-xs font-bold mb-3">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                        Pet Profile
+                    </div>
+<h2 class="text-3xl font-bold mb-1">Milo</h2>
+<p class="text-lg text-secondary font-medium mb-4">Golden Retriever • 2 Years Old</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1.5 bg-surface-container-lowest text-on-surface-variant text-sm rounded-full font-medium">Energetic</span>
+<span class="px-4 py-1.5 bg-surface-container-lowest text-on-surface-variant text-sm rounded-full font-medium">Loves Tennis Balls</span>
+<span class="px-4 py-1.5 bg-surface-container-lowest text-on-surface-variant text-sm rounded-full font-medium">Friendly</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Video Grid - Bento Layout -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-2xl font-bold">Moments with Milo</h3>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">movie</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<!-- Large Featured Card -->
+<div class="col-span-2 row-span-2 relative group rounded-lg overflow-hidden cursor-pointer shadow-sm">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Golden retriever running through a sunny park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLlggiIHFW_pKuTibdByywFoOCBk85YAu8pdwniOdaB-4WU-hu1LqigwG446MdF_vpxtJQrWbqWZMM_TGpvVbJDY9_Isi3bJUDSDGp-HMgOm8nszbCi-yohXdGNfBE3gvduMOGVpK3oufT_8s69rxwfExiUZBvT7E1ocyeoF1Dtf3HK1vO8o5FZ7-ZnLLZzABs2lC7edGOpwiQxWpqRKpmII76vSd7cdPRbivlKxmBaswuK3PqumwzFNm5zGZ9IQYnUNqV-54MM14"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-2 text-white">
+<span class="material-symbols-outlined">play_circle</span>
+<span class="text-sm font-bold">1.2M views</span>
+</div>
+</div>
+<!-- Small Cards -->
+<div class="relative group rounded-lg overflow-hidden cursor-pointer shadow-sm aspect-square">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Small dog wearing a colorful neckerchief" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAymFFMyFStm7cxf3XNbCZ5QhX5YXASOK-nzKk3opagcH74aPW0h-MkAr1dWgWbUI2WA7C0tfQKxv3gUQRmvyMcU054HvsfTchiN-1S6lBN3xRC7USPoB1iB4eA8jHBZ11WdHaOhn2BZlEviEIkchJHn_5MTeT8Lm_UlZD0rv9fww1fL_pMHVgC_90JmKAz3vXVLZuYzCSA1jMA2VkKX-e3FnwOxeo7ADh42qi3ofH1zYEROhC_gNTGaO8XYcLH1rLuJUy_GUWSLFo"/>
+<div class="absolute top-2 right-2 text-white">
+<span class="material-symbols-outlined text-shadow">play_circle</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden cursor-pointer shadow-sm aspect-square">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Two dogs playing together in the grass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJgTCaoWGw0IlJho4eXRRZx0v7hilIH_Wtivr5n4FAwahFM33FIYVtM0KWJBSGDVxsCDmWZ-lKGsL3hKmdkfTZzgsIDvAFyC1PndNIsN5SUntOfGxGYxUoDchYWTjXirQEszlsMcWv0APw-OIbxKzaiHk5orIYTg7vkoAmZBdmwXqcuA7K_UDl2XnQeh9alUr3DVaL-vDawRHxu3jxIykwuxuk-YwU-RFywCZixTblho7Ckw4dqBf4ikZ_ZBCuUR7gD_tMO3UG9d4"/>
+<div class="absolute top-2 right-2 text-white">
+<span class="material-symbols-outlined text-shadow">play_circle</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden cursor-pointer shadow-sm aspect-square">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Pug dog sitting patiently with a head tilt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5aWP8dGv6zJ0eIF14zWA03p5fRYZ7wLNEyu4iYlgmli2XksS9N-LjoGgpKJ0N0npEbJmT8aOnfHSIHp_WxTGB8HchT0uRtI7-DrOI-he0z2EgYcZJ0dQm7Onvh3ZYILUi9KT7kpxw2BeZ3MIPLrB82O91f09oQ5JI2XjA65nW0CL0TGyiqkcCpRtmfckzXR8QuEdZ_Z-dEX0kDF2yvNlrMsI6XuNVTdxWR5cpaSGMprdq4cFkancXWjjaa9KzHEajHSOQqISH2c4"/>
+<div class="absolute top-2 right-2 text-white">
+<span class="material-symbols-outlined text-shadow">play_circle</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden cursor-pointer shadow-sm aspect-square">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Fluffy puppy sleeping on a white rug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsGOZzROvpUUliSzeE3D65iEKtez6qe0xG9EBtr_0H1OsVX3O6x7JVzBiqPT7Z2SOEZ_0It-0uqwK3pFtxLx39IGxgRgOIQLTHdsOBARIMnYgPrQhjSc7XsFhxA--4WHov7HByo08V-lUHz8L7NI1rCHc5infK_2Vpfd8c5M8eZZrLpdSYDoFcu1xTqvndga1pUozIgi9OOh87tySARaPXiRteZcXIzSnkNnSFNGakpxh0rWwpF4CbF9M8pp-BKqTPB074W47eWkA"/>
+<div class="absolute top-2 right-2 text-white">
+<span class="material-symbols-outlined text-shadow">play_circle</span>
+</div>
+</div>
+<div class="relative group rounded-lg overflow-hidden cursor-pointer shadow-sm aspect-square">
+<img alt="Video Thumbnail" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" data-alt="Happy dog catching a frisbee in the air" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATXgM6mn3bo5XICHffzeUOWjTx1fYQJgEbIVJdWk_GYaxwdpY1KMzfzViJFls8y9nKNwijAsL7EDJYkBJnE_D9lifCCiS03bo52Z2PCjoJQ9G5qTjxxR2hQQGdnj1YvX5YZV8HcFvmfJxEZ6vZ5CTybSw-wMjPEk_Ll7L4JypbPF_2MyScdd65o6BcwjMXMRudgYfJmfbxokLk3ut2nzxtKpH_usWEedsabFy27ck1KE0w_Nab1Hhgzn6hW8mCzsaRwMjzE5I2Cug"/>
+<div class="absolute top-2 right-2 text-white">
+<span class="material-symbols-outlined text-shadow">play_circle</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#ffffff]/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-4px_32px_rgba(46,47,47,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-size: 32px;">add_circle</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-colors" href="#">
+<span class="material-symbols-outlined">notifications</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#fb9523] text-white rounded-full p-3 scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</a>
+</nav>
+</body></html>

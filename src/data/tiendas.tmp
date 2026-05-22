@@ -1,0 +1,5 @@
+const tiendas = [  
+  {id:'tienda-1',name:'Tienda Mascotas Barcelona',address:'Carrer de Valencia, 123, 08011 Barcelona',lat:41.3850,lng:2.1500,phone:'+34 931 234 567',hours:'10:00 - 20:00',services:['alimentaci¢n','accesorios','peluquer¡a',' veterinaria']},  
+  {id:'tienda-2',name:'El Mundo del Perro',address:'Carrer de Proven‡a, 456, 08013 Barcelona',lat:41.4000,lng:2.1667,phone:'+34 931 345 678',hours:'09:00 - 21:00',services:['alimentaci¢n','juguetes','camas','paseo de perros']},  
+  {id:'tienda-3',name:'PetCenter S.L.',address:'Avinguda Diagonal, 789, 08021 Barcelona',lat:41.3900,lng:2.1300,phone:'+34 934 567 890',hours:'10:00 - 20:30',services:['alimentaci¢n','farmacia','adiestramiento']},  
+  {id:'tienda-4',name:'Mi Mejor Amigo',address:'Carrer de Mallorca, 321, 08013 Barcelona',lat:41.3950,lng:2.1600,phone:'+34 932 111 222',hours:'09:30 - 20:30',services:['alimentaci¢n','accesorios','adopciones']},  

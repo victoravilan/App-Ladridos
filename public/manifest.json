@@ -3,7 +3,9 @@
   "short_name": "Ladridos",
   "description": "Descubre +380 razas de perros: orígenes, temperamento, cuidados y más.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#FFF8F0",
   "theme_color": "#D4A574",
   "icons": [

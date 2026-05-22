@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Caninoteca - Ladridos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#fb9523",
+              "tertiary-container": "#fdc003",
+              "on-primary-fixed": "#230f00",
+              "error-container": "#f95630",
+              "on-error": "#ffefec",
+              "tertiary": "#755700",
+              "tertiary-dim": "#664b00",
+              "on-primary": "#fff0e6",
+              "primary": "#894c00",
+              "inverse-on-surface": "#9d9d9d",
+              "secondary-fixed": "#fed3c7",
+              "on-background": "#2e2f2f",
+              "surface-variant": "#dddddc",
+              "tertiary-fixed": "#fdc003",
+              "outline-variant": "#aeadad",
+              "on-tertiary-fixed-variant": "#604700",
+              "primary-fixed": "#fb9523",
+              "background": "#f8f6f6",
+              "on-secondary-fixed": "#51352c",
+              "on-tertiary": "#fff1db",
+              "on-tertiary-fixed": "#3d2b00",
+              "secondary-container": "#fed3c7",
+              "on-primary-container": "#482600",
+              "surface-bright": "#f8f6f6",
+              "error-dim": "#b92902",
+              "primary-fixed-dim": "#ea8811",
+              "surface-dim": "#d4d4d4",
+              "primary-dim": "#784200",
+              "on-surface-variant": "#5b5b5b",
+              "secondary-dim": "#67483f",
+              "on-tertiary-container": "#553e00",
+              "on-surface": "#2e2f2f",
+              "on-secondary-fixed-variant": "#705147",
+              "surface-container": "#e9e8e8",
+              "error": "#b02500",
+              "surface-tint": "#894c00",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#0d0e0f",
+              "outline": "#777777",
+              "surface-container-highest": "#dddddc",
+              "on-secondary-container": "#65473e",
+              "secondary": "#74544a",
+              "tertiary-fixed-dim": "#ecb200",
+              "surface": "#f8f6f6",
+              "surface-container-low": "#f2f0f0",
+              "on-error-container": "#520c00",
+              "secondary-fixed-dim": "#efc6b9",
+              "on-primary-fixed-variant": "#552d00",
+              "surface-container-high": "#e3e2e2",
+              "primary-container": "#fb9523",
+              "on-secondary": "#ffefeb"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f8f6f6;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#f8f6f6] dark:bg-stone-900 sticky top-0 z-50 w-full px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-2"><img alt="Ladridos Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ui-nlbX23ffDIu5bZTaNxFX2xHQZKwouk3ZU_VPQzMjPp8bAlit1dP8Tcm6_TAPQwKitxW3caAMqW7coUvhZtXVjMk9ITkMmGU65K5o-TdnGhBBEB_zPebJXVqdEGrKyeb5yok01tZ6gA5l3ogNzZvswC0-DZvH1uWuil86OWTPxUwQaRCf7NgF_qbFDZgc2PZpiAkr0gJOEFgO66Eh19ZBImkoaypAOciPhH8r2_NaJHvq9pbnIpg8V3QiXkD9YPf_J8ETdO-O-Q"/></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#2e2f2f] opacity-70 hover:bg-[#e9e8e8] dark:hover:bg-stone-700 px-3 py-1 rounded-full transition-colors duration-300" href="#">Explorar</a>
+<a class="text-[#894c00] font-bold hover:bg-[#e9e8e8] dark:hover:bg-stone-700 px-3 py-1 rounded-full transition-colors duration-300" href="#">Caninoteca</a>
+<a class="text-[#2e2f2f] opacity-70 hover:bg-[#e9e8e8] dark:hover:bg-stone-700 px-3 py-1 rounded-full transition-colors duration-300" href="#">Notificaciones</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-[#e9e8e8] transition-colors" data-icon="search">search</button>
+<div class="w-10 h-10 rounded-full bg-secondary-container overflow-hidden ring-2 ring-primary-container">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="User profile portrait smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAdq8juYHsjo4B4NmulCuLO2qjgV_g5WAe5jGUJ3h4iKke60LTXVwsj_novc-TXw6ReL3ydUmTg2Q0Yr3abgl6D36nTqx3wvw_5_5mbNdZ6uzDpW-yOP7uBTnRK9soPGAlh9S-OqLCSZ78Ei9ZWYo2V0onl-9c71wv_dJrnKUNk4F3qQKoz9-saFSrjLDb1fZsY-csHqno6ACd10zY8mR-LnQiPdOdVZjiUSw0XhbMfCJHqBGUn9b9x01on_Q1g9XPPFcAeDu-yro"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-8 pb-32">
+<!-- Search & Hero -->
+<section class="mb-12">
+<div class="mb-8">
+<h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-on-surface mb-4 leading-tight">
+                    Descubre tu <span class="text-primary">alma perruna</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+                    Explora nuestra enciclopedia completa de razas. Desde los guardianes más valientes hasta los compañeros de sofá más dulces.
+                </p>
+</div>
+<div class="relative max-w-3xl">
+<div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-lg py-5 pl-16 pr-8 text-on-surface placeholder:text-on-surface-variant focus:ring-4 focus:ring-primary-container/30 transition-all text-lg shadow-sm" placeholder="Busca una raza (ej. Golden Retriever, Beagle...)" type="text"/>
+</div>
+</section>
+<!-- Categories (Horizontal Scroll) -->
+<section class="mb-12 overflow-x-auto no-scrollbar -mx-6 px-6">
+<div class="flex gap-3 pb-2">
+<button class="flex items-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-full whitespace-nowrap font-medium shadow-md transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]" data-icon="apps">apps</span>
+                    Todas las Razas
+                </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full whitespace-nowrap font-medium hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="straighten">straighten</span>
+                    Razas Pequeñas
+                </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full whitespace-nowrap font-medium hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="monitor_weight">monitor_weight</span>
+                    Razas Grandes
+                </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full whitespace-nowrap font-medium hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="work">work</span>
+                    Perros de Trabajo
+                </button>
+<button class="flex items-center gap-2 bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full whitespace-nowrap font-medium hover:bg-primary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+                    Ideales para Piso
+                </button>
+</div>
+</section>
+<!-- Bento Grid Cards -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Featured Card (Large) -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm group cursor-pointer hover:shadow-xl transition-all duration-300">
+<div class="relative h-[300px] md:h-[450px]">
+<img alt="Golden Retriever" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Golden Retriever sitting in a golden field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXYSMDuP5xoijWGdgJ0bmVIGiG1Z8aFZ6M3s_oASSdise2vmKD1Qdh8ESSzSTwS5GrN_lD5mrHL-bUg05ynfL-KS-q1uZ1n6wpc6NRiEKvN3QcEB6D7J4JzznqbZTHA7jiBLL2A76e8YNZGdtOaW_Y1MSivZz0dZ4YXka_PepcAkWq6bDA9OjHWEo1z9ZDGyJNQHJBrpiiyIkA5UU25_n8nfWcXBgo4AMKd3LTtkZDaNzUi2fVA-I33X-Z0Kt2vNqUFdwWrrlrlzE"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Destacado</span>
+</div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-3xl font-bold text-on-surface mb-1">Golden Retriever</h3>
+<p class="text-primary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Reino Unido
+                            </p>
+</div>
+<div class="bg-primary-container/20 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary" data-icon="favorite" data-weight="fill">favorite</span>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        Inteligente, amable y muy confiable. El Golden es el compañero familiar por excelencia, conocido por su paciencia infinita y su deseo de complacer.
+                    </p>
+<div class="grid grid-cols-3 gap-4 border-t border-surface-container pt-6">
+<div class="text-center">
+<span class="block text-xs uppercase font-bold text-outline tracking-widest mb-1">Energía</span>
+<div class="flex justify-center gap-0.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span>
+</div>
+</div>
+<div class="text-center border-x border-surface-container">
+<span class="block text-xs uppercase font-bold text-outline tracking-widest mb-1">Tamaño</span>
+<span class="text-on-surface font-semibold">Grande</span>
+</div>
+<div class="text-center">
+<span class="block text-xs uppercase font-bold text-outline tracking-widest mb-1">Afecto</span>
+<span class="text-on-surface font-semibold">Alto</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm group cursor-pointer hover:shadow-lg transition-all">
+<div class="relative h-48">
+<img alt="French Bulldog" class="w-full h-full object-cover" data-alt="French Bulldog looking curious" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkH3bxy_PFapAvsPNRagoDgLilv4iD0zq_1KNrrJBz3hNKsp7SOHoZubOoGSiSxolbzt0X_koQRuKAL3FCH4dR89dkNThAJgHFHvvtaAi9jCUSOnNK11klU92GUyApgp2qY3U81MTfkOPp3yXiBz7acEEGcvzTyl_F5DpPuDocBc0RjIMD2O0nGuInfO9zlusjwQdy43vLhUjIFFvM_uQ5QH2O2yFn1blaeOlDAJXyAMRXGqQWS1nY-Y8pvDBT2Ea8r5TP2t1Uxzc"/>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-on-surface mb-1">Bulldog Francés</h3>
+<p class="text-sm text-on-surface-variant mb-4">Ideal para la vida urbana y espacios pequeños.</p>
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Pequeño</span>
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Baja Energía</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm group cursor-pointer hover:shadow-lg transition-all">
+<div class="relative h-48">
+<img alt="Border Collie" class="w-full h-full object-cover" data-alt="Border Collie in motion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYcWrDR7ip2-XPAb-lB7LgD9CKvjkjuEKVAzqkXfY3p0yEWmf5yHm_44pj4LqkUYyUk52ogGOjxptbLWCgQoVLcHtrnenYtLkVpMgbirlFANRtu6YuPuE-QmPEQc3QMkOwfpOeSdND8KT5cGbSweUwHDPL3PmahQwXGgSrIdSdl7l6HDLlUfFtVfDZpXamq1A_s06aPYHfGI8cj7apY7AcA57OZtFX2s8U6d405Vmxr6cDbPm1pUQ8k2J3ELgouxEu4KMyaEye7UQ"/>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-on-surface mb-1">Border Collie</h3>
+<p class="text-sm text-on-surface-variant mb-4">La raza más inteligente del mundo, nacida para trabajar.</p>
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Mediano</span>
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Muy Activo</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm group cursor-pointer hover:shadow-lg transition-all">
+<div class="relative h-48">
+<img alt="Beagle" class="w-full h-full object-cover" data-alt="Beagle hound sniffing ground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy2OKJcKj1HObvdDoCHVhm1Gj-9arz9CKs_0xikKyYjACZ_hIkaoPKy6sIaBB3zOAELHPxxlwC1dtU_PqHVdnEzjplxTB_2q1oEp3DadFppshD56MxTjSL3nODCDb2uDHGV3EgSHZGb_Ef8n1gebk_xTHlkWxoVW45wNW1XYF4fL3FfAI5BxHxIul6oJ2Cs2HQ0aVyTO1IPlC4w7R53mRkuIag5bXspJSPdwOTU0uUGsK9KLUU4bzYRu3_4yoLm0s1Akg59-zdkIY"/>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-on-surface mb-1">Beagle</h3>
+<p class="text-sm text-on-surface-variant mb-4">Aventurero, curioso y con un olfato inigualable.</p>
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Mediano</span>
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Curioso</span>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm group cursor-pointer hover:shadow-lg transition-all">
+<div class="relative h-48">
+<img alt="Shiba Inu" class="w-full h-full object-cover" data-alt="Shiba Inu standing alert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY3tZW2645I9do6XrHM587iUIKT-2KZS4mk4j6ff6CCRYIUFnJNLTwCNGtOqHWt6RkDecCp2awHOUpXssI-W3sRmGXWyY-h2hr0idi2Kw1b7T6OOjW18bQZoRLSySXl4YXzTuBpKFGtiPzzcD9_Vcfsv42ebpQy4q6x6yV54Sk09wJHogmIvsSrQV-3RXLVrPmfXA6zm3pJ2iLrfEJwEsfZc96SLmTylLmwSWMFYW7hls0Nh2WVt-Sr7tWLP6FX047z9uWQ7dmfUA"/>
+</div>
+<div class="p-5">
+<h3 class="text-xl font-bold text-on-surface mb-1">Shiba Inu</h3>
+<p class="text-sm text-on-surface-variant mb-4">Independiente, fiel y con un espíritu antiguo japonés.</p>
+<div class="flex items-center gap-2">
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Mediano</span>
+<span class="bg-surface-container px-3 py-1 rounded-full text-xs font-medium">Leal</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-16 bg-gradient-to-br from-primary to-primary-container rounded-xl p-10 text-white relative overflow-hidden">
+<div class="relative z-10 max-w-lg">
+<h2 class="text-3xl font-bold mb-4">¿No encuentras lo que buscas?</h2>
+<p class="text-on-primary opacity-90 mb-8 text-lg">Nuestra biblioteca crece cada día gracias a nuestra comunidad. ¡Ayúdanos a completar la ficha de tu raza favorita!</p>
+<button class="bg-white text-primary font-bold px-8 py-4 rounded-full hover:bg-on-primary transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    Sugerir Nueva Raza
+                </button>
+</div>
+<div class="absolute right-0 bottom-0 top-0 w-1/3 opacity-20 hidden md:block">
+<span class="material-symbols-outlined text-[300px] absolute -right-16 -bottom-16" data-icon="pets">pets</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#ffffff]/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-[0_-4px_32px_rgba(46,47,47,0.05)] rounded-t-[3rem]">
+<button class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-medium mt-1">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-[#fb9523] text-white rounded-full p-3 shadow-lg transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<!-- No label needed for icons_only type, but added small visually for context -->
+</button>
+<button class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#2e2f2f] dark:text-stone-400 p-3 hover:bg-[#fb9523]/10 dark:hover:bg-orange-900/20 rounded-full transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</nav>
+</body></html>

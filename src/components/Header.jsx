@@ -14,7 +14,8 @@ export default function Header() {
     <header className="header">
       <div className="header-inner">
         <Link to="/" className="logo">
-          <img src="/images/logo%20ladridos.png" alt="Ladridos" />
+          <img src="/images/logo2 ladridos.png" alt="Ladridos" />
+          <span className="logo-beta-text">Versión Beta</span>
         </Link>
 
         <nav className="main-nav" aria-label="Principal">
@@ -24,9 +25,17 @@ export default function Header() {
           <NavLink to="/caninoteca" className={({ isActive }) => isActive ? 'nav-link nav-link-active' : 'nav-link'}>
             Caninoteca
           </NavLink>
+          <NavLink to="/patas" className={({ isActive }) => isActive ? 'nav-link nav-link-active' : 'nav-link'}>
+            Patas
+          </NavLink>
           {currentUser && (
             <NavLink to="/perfil" className={({ isActive }) => isActive ? 'nav-link nav-link-active' : 'nav-link'}>
               Mi Perfil
+            </NavLink>
+          )}
+          {currentUser && currentUser.email === 'info.victoravilan@gmail.com' && (
+            <NavLink to="/admin" className={({ isActive }) => isActive ? 'nav-link nav-link-active' : 'nav-link'}>
+              ADM
             </NavLink>
           )}
         </nav>

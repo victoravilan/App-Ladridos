@@ -71,3 +71,16 @@ dist/
 .ruff_cache/
 .mypy_cache/
 .DS_Store
+
+# Agent directories and temp files
+.agents/
+.claude/
+.kiro/
+.qwen/
+.trae/
+node_modules_old/
+extracted_breed.txt
+fix-cr.js
+fix-cr2.mjs
+skills-lock.json
+pnpm-lock.yaml
